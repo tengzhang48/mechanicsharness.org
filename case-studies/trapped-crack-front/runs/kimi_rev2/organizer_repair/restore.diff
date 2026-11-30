@@ -1,8 +1,8 @@
 500c500
 <         "S2": float(s2_global + 2 * np.pi * R3_LOAD),
 ---
->         "S2": float(s2_global + 2 * np.pi * R3_LOAD * measured_alpha),  # CORRECTED: the slip, not K, is turned; b3/b2 = measured_alpha
+>         "S2": float(s2_global + 2 * np.pi * R3_LOAD * measured_alpha),  # CORRECTED: turn the slip first, then divide by each mode's compliance
 502c502
 <         "S3": float(s3_global - 2 * np.pi * R2_LOAD),
 ---
->         "S3": float(s3_global - 2 * np.pi * R2_LOAD / measured_alpha),  # CORRECTED: the slip, not K, is turned; b2/b3 = 1/measured_alpha
+>         "S3": float(s3_global - 2 * np.pi * R2_LOAD / measured_alpha),  # CORRECTED: turn the slip first, then divide by each mode's compliance
