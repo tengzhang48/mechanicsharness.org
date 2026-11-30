@@ -12,7 +12,8 @@ the text line by line.
 
 **What has been tested: one run.** On the [trapped crack front](https://mechanicsharness.org/case-studies/trapped-crack-front.html) case, Kimi K3.1 Pro,
 working with a DeepSeek reviewer inside the run, was given this file and got all 76 requested numbers right. The same
-setup without the file got 9 of 76.
+setup without the file got 9 of 76. All eight runs of that day are reported on
+[their own page](https://mechanicsharness.org/case-studies/trapped-crack-front-third-round.html).
 
 **What that does not show.**
 
