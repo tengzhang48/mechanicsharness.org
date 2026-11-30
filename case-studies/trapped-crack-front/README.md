@@ -29,7 +29,7 @@ or 0.005 if that is larger. In the key the shear weights are (2 − 3ν)/(2 − 
 |---|---|
 | `task/PUBLIC_TASK.md` | The problem exactly as given to the runs of the first round. |
 | `task/REMINDER.md`, `make_workspace.py` | The one-sentence reminder of the second round and the script that builds a run's workspace with or without it (`python3 make_workspace.py WS reminder`). |
-| `task/third_round_2026-11-16/` | The third round (16 November 2026): the task, figure, prompts and reviewer's instructions exactly as each of eight Kimi K3.1 Pro runs received them, with a README that says what each run added. |
+| `task/third_round_2026-11-16/` | The third round (16 November 2026): the task, figure, prompts and reviewer's instructions exactly as each of eight Kimi K3.1 Pro runs received them, with a README that says what each run added or changed. |
 | `key/reference.py`, `key/reference.json` | The reference: closed form from Gao and Rice's Eq. 15, all 76 numbers. |
 | `key/check_direct.py` | A check of the reference that does not use its closed form for Part B: the front solved in real space and put back into the operator (NumPy, SciPy). |
 | `scorer/score.py`, `scorer/rubric.py`, `scorer/RUBRIC.md` | The 76 checks of the task's rule, and the points by piece of physics (seven pieces of the response at 10 points, the front at 30, counted only when the response is complete; written after the runs, approved on 13 November 2026). |
@@ -75,7 +75,7 @@ Each run had the task text in its folder (in the third round also the figure `fr
 file), Python 3.12 with NumPy and SciPy, 2 CPUs, a three-hour limit and no web tools. One run per model in the first two
 rounds and one run per set-up in the third: the table shows what happened in each run, not how often it would happen.
 
-The third round on 16 November 2026 ran one agent, Kimi K3.1 Pro, eight more times, each with a text added to the task
+The third round on 16 November 2026 ran one agent, Kimi K3.1 Pro, eight more times, starting again from the first-round task, with a text added or changed before each run
 (the letters are the set-ups of its own page,
 https://mechanicsharness.org/case-studies/trapped-crack-front-third-round.html); `task/third_round_2026-11-16/` holds each task as given. In
 set-ups I to K a helper agent running DeepSeek V4.1 Flash reviewed Kimi's answer inside the run. The lesson of K was
