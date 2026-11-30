@@ -2,17 +2,14 @@
 
 <img src="assets/apple-touch-icon.png" width="72" align="right" alt="">
 
-**Helping people and AI agents learn mechanics and apply it to real-world problems, with results checked against independent
-references.**
+**Helping people and AI agents learn mechanics and apply it to real-world problems.**
 
-The goals of mechanics have not changed: to understand physical mechanisms and to solve real-world problems. AI makes more
-problems tractable, which is a reason to revisit analytical and computational methods and to bring mathematics and mechanics
-closer together.
-
-Benchmarks serve these goals; they are not the goal. So far ours are problems built on published papers, most of them in
-fracture mechanics, each with AI agent runs on it. Each fracture case also has a study page, and
-Fracture Mechanics 101, in editions [for people](https://mechanicsharness.org/case-studies/fracture-101.html) and
-[for agents](case-studies/fracture-101-agent/fracture-101.md), gives the background. Real-world problems, checked against measurements, are the aim.
+Mechanics is about understanding physical mechanisms and solving practical problems, and AI now lets us take on many
+more of them. The cases here are a first step. Each starts from published work, an AI agent attempts it, and the agent's
+results are checked against a reference it never sees. Study pages explain the mechanics behind most of the cases, with
+background notes [for people](https://mechanicsharness.org/case-studies/fracture-101.html) and a companion text
+[for agents](case-studies/fracture-101-agent/fracture-101.md). The longer-term aim is real-world problems, checked against
+measurements.
 
 Website: **https://mechanicsharness.org**
 
