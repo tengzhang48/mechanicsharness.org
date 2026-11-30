@@ -2,8 +2,17 @@
 
 <img src="assets/apple-touch-icon.png" width="72" align="right" alt="">
 
-**How AI agents and mechanics can work together, with every result checked against an independent reference or a
-measurement.**
+**Helping people and AI agents learn mechanics and apply it to real-world problems, with results checked against independent
+references.**
+
+The goals of mechanics have not changed: to understand physical mechanisms and to solve real-world problems. AI makes more
+problems tractable, which is a reason to revisit analytical and computational methods and to bring mathematics and mechanics
+closer together.
+
+Benchmarks serve these goals; they are not the goal. So far ours are problems built on published papers, most of them in
+fracture mechanics, each with AI agent runs on it. Each fracture case also has a study page, and
+Fracture Mechanics 101, in editions [for people](https://mechanicsharness.org/case-studies/fracture-101.html) and
+[for agents](case-studies/fracture-101-agent/fracture-101.md), gives the background. Real-world problems, checked against measurements, are the aim.
 
 Website: **https://mechanicsharness.org**
 
@@ -30,7 +39,7 @@ nine values and missed the drained-tip value.
 
 | Level | What the agent does | Cases |
 |---|---|---|
-| 1. Classical problems | Analysis problems with known answers, from published papers. The agent derives and computes the asked quantities. | Poroelastic crack (Detournay and Cheng 1991); thin-film cracking (Xia and Hutchinson 2000); viscoelastic crack (Hui and Long 2026); grain-boundary diffusion wedge (Gao et al. 1999); HRR field and notch (Hutchinson 1968); crack bridging (Bao and Suo 1992) |
+| 1. Classical problems | Analysis problems with known answers, from published papers. The agent derives and computes the asked quantities. | Poroelastic crack (Detournay and Cheng 1991); thin-film cracking (Xia and Hutchinson 2000); viscoelastic crack (Hui and Long 2026); grain-boundary diffusion wedge (Gao et al. 1999); HRR field and notch (Hutchinson 1968); crack bridging (Bao and Suo 1992); trapped crack front (Gao and Rice 1986); interface crack between two layers (Suo and Hutchinson 1990) |
 | 2. Published research models | The agent implements a recent paper's model as working simulation code, checked against an independent reference. | Magnetic elastomer (Rambausek et al. 2022); battery fatigue (Noii et al. 2024) |
 | 3. Real-world problems | Open questions without a published answer, judged against measurements. This is the aim. | Planned |
 
