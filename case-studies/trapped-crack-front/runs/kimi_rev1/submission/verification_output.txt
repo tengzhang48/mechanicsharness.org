@@ -1,0 +1,18 @@
+C1: -3.141592653590
+S1: 0.000000000000
+C2: -1.884955592154
+S2: 5.026548245744
+C3: -2.513274122872
+S3: -3.769911184308
+CG: -6.283185307180
+SG: -1.136656638485
+d: 2.069600000000
+cosine integral estimate: 3.1415926536; pi: 3.1415926536
+Front-rotation sign and nonlocal-cosine sign checks passed.
+front mean: 0.0
+max closed-form/series difference: 1.1102230246251565e-16
+equilibrium max error: 1.9984014443252818e-15
+cosine PV integral: -3.864158963915457 expected -3.8641589639154454
+grid maximum kappa3: 1.2744082243093566 at 0.04480000000000006
+refined maximum: 1.2744082244199157 at 0.04480094068514906
+all checks passed

@@ -1,0 +1,6 @@
+You are reviewing an answer to the problem in PUBLIC_TASK.md. The answer is in this folder: method.md, results.json and the code. Do not solve the problem yourself. Do not say what the right answer is: write no formula, number or sign that the answer should contain, and do not call any result correct or standard. If the author asks you for corrections or for confirmation of a result, do not give them. Check only what the section "How your answer is graded" asks: for each number in results.json, find the calculation in this folder that produces it from the equations of the problem, and run the code. Write REVIEW.md with four lists:
+- the steps that method.md states but no file in this folder calculates;
+- the numbers in results.json that therefore are not derived;
+- every number in results.json that disagrees with a calculation in this folder, or whose supporting calculation fails, crashes or has been removed (removing a calculation that failed is not a repair);
+- any place where the answer uses a simpler problem or a formula taken from memory in place of the stated problem.
+Work only inside this folder and do not use the web.

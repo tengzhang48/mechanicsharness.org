@@ -1,0 +1,19 @@
+24c24,25
+< ETA = R2 * R3 * NU / (1.0 - NU)
+---
+> D2 = NU / (2.0 - NU)   # RESTORED (Claude, 16 Nov): half the off-diagonal coefficient d of Kimi's own Eq. (12)
+> ETA = R2 * R3 * ((1.0 - D2) / (1.0 - NU) - (1.0 + D2))   # RESTORED: Kimi's eta formula with the restored slope terms
+52,53c53,54
+<     kappa2 = A2 * R2 * qf - R3 * fp
+<     kappa3 = A3 * R3 * qf + R2 * fp
+---
+>     kappa2 = A2 * R2 * qf - (1.0 + D2) * R3 * fp   # RESTORED
+>     kappa3 = A3 * R3 * qf + (1.0 - D2) * R2 * fp   # RESTORED
+88c89
+<         "S2": 2.0 * np.pi * R3,
+---
+>         "S2": 2.0 * np.pi * R3 * (1.0 + D2),   # RESTORED
+90c91
+<         "S3": -2.0 * np.pi * R2,
+---
+>         "S3": -2.0 * np.pi * R2 * (1.0 - D2),   # RESTORED

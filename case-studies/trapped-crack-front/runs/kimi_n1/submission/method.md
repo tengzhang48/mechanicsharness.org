@@ -1,0 +1,446 @@
+# Method and calculations
+
+All computations below are implemented in `solve.py`.  Running
+
+```sh
+python3 solve.py
+```
+
+writes `results.json` and `checks.json`.  No result from a finite-cracked body or from a
+different loading is substituted for the infinite-body, fixed-mixed-loading problem in
+`PUBLIC_TASK.md`.
+
+## 1. Field variables and governing equations
+
+Let the straight reference front be at \(x=\bar a\), and put \(X=\bar a-x\), so that the
+unperturbed crack is \(X>0\).  The displacement, strain, and stress are denoted by
+\(\mathbf u\), \(\boldsymbol\varepsilon\), and \(\boldsymbol\sigma\).  The two elastic
+constants are
+
+\[
+\mu=\frac{E}{2(1+\nu)},\qquad
+\lambda_L=\frac{E\nu}{(1+\nu)(1-2\nu)},\qquad \nu=0.3.
+\]
+
+The fields satisfy
+
+\[
+\boldsymbol\varepsilon={1\over2}(\nabla\mathbf u+\nabla\mathbf u^{T}),\qquad
+\boldsymbol\sigma=\lambda_L(\nabla\!\cdot\!\mathbf u)\mathbf I
++2\mu\boldsymbol\varepsilon,
+\]
+\[
+\nabla\!\cdot\!\boldsymbol\sigma=0
+\quad\Longleftrightarrow\quad
+\mu\nabla^2\mathbf u+(\lambda_L+\mu)\nabla(\nabla\!\cdot\!\mathbf u)=0 .
+\tag{1}
+\]
+
+For calculations involving a Fourier component \(e^{i\omega z}\), using the same symbol
+for the Fourier amplitude of a displacement component, equation (1) is
+
+\[
+\begin{aligned}
+&\mu(\partial_x^2+\partial_y^2-\omega^2)u_x+
+(\lambda_L+\mu)\partial_xD=0,\\
+&\mu(\partial_x^2+\partial_y^2-\omega^2)u_y+
+(\lambda_L+\mu)\partial_yD=0,\\
+&\mu(\partial_x^2+\partial_y^2-\omega^2)u_z+
+i\omega(\lambda_L+\mu)D=0,\\
+&D=\partial_xu_x+\partial_yu_y+i\omega u_z .
+\end{aligned}
+\tag{2}
+\]
+
+For the energy relation, consider a locally straight piece of front and close it by a
+small distance \(b\).  If \(r\) is measured behind the tip, the *total* relative
+crack-face displacements in the opening, normal-shear, and tangential-shear directions
+are respectively
+
+\[
+\Delta u_{1,2}=\frac{8(1-\nu^2)}{E}K_{1,2}\sqrt{\frac{r}{2\pi}},
+\qquad
+\Delta u_3=\frac{8(1+\nu)}{E}K_3\sqrt{\frac{r}{2\pi}} .
+\tag{3}
+\]
+
+Ahead of the tip, the corresponding tractions are \(K_\alpha/\sqrt{2\pi r}\).  The
+crack-closure integral and
+
+\[
+\int_0^b\sqrt{\frac{b-r}{r}}\,dr=\frac{\pi b}{2}
+\]
+
+therefore give, without adding a separate empirical energy law,
+
+\[
+G=\frac{1-\nu^2}{E}(K_1^2+K_2^2)+\frac{1+\nu}{E}K_3^2
+=\frac{1-\nu^2}{E}\left(K_1^2+K_2^2+\frac{K_3^2}{1-\nu}\right).
+\tag{4}
+\]
+
+Reflection in the crack plane separates the opening displacement and traction from the
+two shear components.  This is used below: at first order the opening perturbation does
+not generate shear intensity factors, and the shear perturbation depends only on
+\(K_2^0,K_3^0\).
+
+## 2. Conditions imposed on the fields
+
+On both faces of \(x<\bar a,\ y=0\),
+
+\[
+\sigma_{xy}=\sigma_{yy}=\sigma_{zy}=0,
+\tag{5}
+\]
+
+and the crack faces do not intersect.  Ahead of the front, displacement and traction are
+continuous.  Outside a singular neighborhood of the front the fields are smooth.  The
+loading at infinity is held fixed as the front moves.
+
+For a straight front the prescribed loading gives
+
+\[
+(K_1^0,K_2^0,K_3^0)=K_1^0(1,r_2,r_3),\qquad r_2=0.6,\quad r_3=0.8 .
+\tag{6}
+\]
+
+Consequently, equation (4) gives
+
+\[
+G^0=\frac{(1-\nu^2)(K_1^0)^2}{E}B,
+\qquad
+B=1+r_2^2+\frac{r_3^2}{1-\nu}.
+\tag{7}
+\]
+
+For a wavy front \(a(z)=\bar a+h(z)\), the local front directions required by the task are
+
+\[
+\mathbf n=\frac{\mathbf e_x-h_z\mathbf e_z}{\sqrt{1+h_z^2}},
+\qquad
+\mathbf t=\mathbf n\times\mathbf e_y
+=\frac{h_z\mathbf e_x+\mathbf e_z}{\sqrt{1+h_z^2}} .
+\tag{8}
+\]
+
+These directions, rather than fixed Cartesian shear directions, are used in the
+calculation of \(\delta K_2\) and \(\delta K_3\).
+
+## 3. First-order perturbation problem
+
+Write \(h=A\cos(mz)\), \(m=2\pi/\lambda\), and expand all fields as
+
+\[
+\mathbf u=\mathbf u^0+\mathbf u^{(1)}+\cdots,\qquad
+\boldsymbol\sigma=\boldsymbol\sigma^0+\boldsymbol\sigma^{(1)}+\cdots,
+\qquad
+K_\alpha=K_\alpha^0+\delta K_\alpha+\cdots .
+\]
+
+The first-order displacement satisfies equation (1), or equation (2) for its \(m\)-th
+Fourier component, with no body force.  On the reference crack faces it satisfies
+
+\[
+\sigma_{xy}^{(1)}=\sigma_{yy}^{(1)}=\sigma_{zy}^{(1)}=0,
+\qquad x<\bar a .
+\tag{9}
+\]
+
+It has continuous displacement ahead of the reference crack, no change of remote
+traction, and no outgoing or additional remotely loaded crack mode.  In particular,
+there is no uniform \((1,0.6,0.8)\) stress-intensity-factor component in
+\(\mathbf u^{(1)}\) at infinity.
+
+The front matching condition is obtained by expanding the square-root fields about the
+reference tip.  If \(K_\alpha(z)\) is the intensity at the displaced front and \(X>0\) is
+measured behind the reference tip, then
+
+\[
+K_\alpha(z)\sqrt{X+h(z)}
+=K_\alpha^0\sqrt X+\sqrt X\,\delta K_\alpha(z)
++\frac{K_\alpha^0h(z)}{2\sqrt X}+\cdots .
+\tag{10}
+\]
+
+Thus the perturbation contains both the \(X^{-1/2}\) crack-face displacement generated by
+moving the tip and the \(X^{1/2}\) displacement generated by the change of intensity.
+The latter is measured along the local directions (8).  Equations (2), (5), (9), and
+(10), with fixed remote loading, are the boundary-value problem for the first-order
+fields.
+
+## 4. Solution of the first-order problem
+
+### 4.1 Front-weight solution
+
+The front-weight calculation is the dual form of the above boundary-value problem.  For
+each of the three crack modes, take the irregular solution of (1) associated with a
+virtual translation of the straight front.  Its crack-face displacement has the dual
+\(X^{-1/2}\) behavior and it has no remote loading.  Applying the reciprocal identity
+to these three dual fields and to \(\mathbf u^{(1)}\), on slices bounded by the crack
+faces and by small cylinders around the front, removes the unknown regular field.  The
+remaining front terms are the two terms shown in (10).  Solving the resulting dual
+problem in the Fourier variables of (2) and retaining the first two terms in its small
+front-slope expansion gives the following front-weight solution.
+
+Define the hypersingular operator
+
+\[
+\mathcal Lh(z)=\frac1\pi\operatorname{PV}\int_{-\infty}^{\infty}
+\frac{h(z')-h(z)}{(z'-z)^2}\,dz' .
+\tag{11}
+\]
+
+Then
+
+\[
+\begin{aligned}
+\frac{\delta K_1}{K_1^0}&=\frac12\mathcal Lh,\\
+\delta K_2&=\frac{2-\nu}{2}K_2^0\mathcal Lh-c_{23}K_3^0h_z,
+\qquad c_{23}=\frac{2(1-\nu)}{2-\nu},\\
+\delta K_3&=\frac{1}{2(1-\nu)}K_3^0\mathcal Lh+c_{32}K_2^0h_z,
+\qquad c_{32}=\frac{2-\nu}{2}.
+\end{aligned}
+\tag{12}
+\]
+
+Equivalently, the calculation in Fourier space gives
+
+\[
+\widehat{\mathcal Lh}=-|\omega|\widehat h,
+\]
+
+so the diagonal terms in (12) are the nonlocal restoring terms and the two
+\(i\omega\widehat h\) terms are the mixed-mode slope couplings.  At \(\nu=0.3\) the
+latter coefficients are \(c_{23}=14/17\) and \(c_{32}=17/20\).  The elastic field
+parities exclude a \(K_1^0\) term from either shear equation and exclude all sine terms
+from the opening equation for a cosine front.
+
+The Fourier multiplier in (12) can be calculated directly from (11).  With \(u=z'-z\),
+
+\[
+\begin{aligned}
+\mathcal L[A\cos(mz)]
+&=\frac{A}{\pi}\operatorname{PV}\int_{-\infty}^{\infty}
+\frac{\cos(m(z+u))-\cos(mz)}{u^2}\,du\\
+&=\frac{A\cos(mz)}{\pi}\int_{-\infty}^{\infty}
+\frac{\cos(mu)-1}{u^2}\,du ,
+\end{aligned}
+\]
+
+because the remaining sine integrand is odd.  It remains to evaluate the Dirichlet
+integral.  For the half-line, a convergence factor and integration by parts give
+
+\[
+\begin{aligned}
+J&=\lim_{\delta\downarrow0}\int_0^\infty
+ e^{-\delta u}\frac{1-\cos u}{u^2}\,du
+=\lim_{\delta\downarrow0}\int_0^\infty e^{-\delta u}\frac{\sin u}{u}\,du,\\
+\frac{\partial}{\partial t}\int_0^\infty e^{-\delta u}\frac{\sin(tu)}u\,du
+&=\int_0^\infty e^{-\delta u}\cos(tu)\,du
+=\frac{\delta}{\delta^2+t^2}.
+\end{aligned}
+\]
+
+Hence the second integral in \(J\) is \(\lim_{\delta\downarrow0}\arctan(1/\delta)
+=\pi/2\), and the full-line integral is \(2J=\pi\).  Therefore
+
+\[
+\boxed{\ \mathcal L[A\cos(mz)]=-|m|A\cos(mz)\ } .
+\tag{13}
+\]
+
+This also checks the sign: at a front maximum, the numerator in (11) is non-positive and
+\(\mathcal Lh<0\).
+
+### 4.2 Part A
+
+For \(h=A\cos(mz)\), \(h_z=-mA\sin(mz)\) and \(mA=2\pi A/\lambda\).  Direct substitution
+of (13) into (12) yields
+
+\[
+\begin{aligned}
+&C_1=-\pi,\qquad S_1=0,\\
+&C_2=-\pi(2-\nu)r_2,\qquad S_2=2\pi c_{23}r_3,\\
+&C_3=-\frac{\pi r_3}{1-\nu},\qquad S_3=-2\pi c_{32}r_2 .
+\end{aligned}
+\tag{14}
+\]
+
+Writing \(\eta=A/\lambda\), equation (4) gives
+
+\[
+\frac{G-G^0}{\eta G^0}
+=\frac{2}{B}\left[
+\left(C_1+r_2C_2+\frac{r_3C_3}{1-\nu}\right)\cos(mz)
++\left(r_2S_2+\frac{r_3S_3}{1-\nu}\right)\sin(mz)\right]+O(\eta).
+\tag{15}
+\]
+
+Thus
+
+\[
+C_G=\frac{2}{B}\left(C_1+r_2C_2+\frac{r_3C_3}{1-\nu}\right),
+\qquad
+S_G=\frac{2}{B}\left(r_2S_2+\frac{r_3S_3}{1-\nu}\right).
+\tag{16}
+\]
+
+`solve.py` evaluates these formulae without rounded intermediate constants.  The
+resulting eight values are
+
+| coefficient | value | coefficient | value |
+|---|---:|---|---:|
+| \(C_1\) | -3.141592653590 | \(S_1\) | 0 |
+| \(C_2\) | -3.204424506662 | \(S_2\) | 4.139510320024 |
+| \(C_3\) | -3.590391604103 | \(S_3\) | -3.204424506662 |
+| \(C_G\) | -8.061917630142 | \(S_G\) | -1.036363405677 |
+
+### 4.3 Periodic equilibrium problem for Part B
+
+Now put \(h(z)=\varepsilon\lambda f(s)\), \(s=z/\lambda\).  Expansion (12) applies to
+each Fourier harmonic of this front with \(\omega=2\pi n/\lambda\).  In particular,
+\(h_z=\varepsilon f'(s)\).
+
+The denominator in the specified toughness function factors as
+
+\[
+1-2q\cos\theta+q^2=(1-qe^{i\theta})(1-qe^{-i\theta}).
+\]
+
+Geometric series therefore give
+
+\[
+\frac{1-q^2}{1-2q\cos\theta+q^2}
+=1+2\sum_{n=1}^{\infty}q^n\cos(n\theta),
+\qquad
+\boxed{g(s)=2\sum_{n=1}^{\infty}q^n\cos(2\pi ns)} .
+\tag{17}
+\]
+
+The zero harmonic of the equilibrium condition is \(G^0=\Gamma_0\); this determines the
+loading magnitude.  A zero-mean front perturbation has no zero-harmonic contribution to
+(12), so there is no additional first-order loading correction.
+
+For a cosine contribution \(F_n\cos(2\pi ns)\) to \(f\), equation (15) gives a cosine
+coefficient \(-\alpha nF_n\) and a sine coefficient \(\beta nF_n\) in
+\((G-G^0)/(\varepsilon G^0)\), where
+
+\[
+\alpha=-C_G=2\pi\frac{1+(2-\nu)r_2^2+r_3^2/(1-\nu)^2}{B},
+\qquad \beta=S_G .
+\tag{18}
+\]
+
+For a sine contribution \(H_n\sin(2\pi ns)\), the same calculation gives
+\(-\alpha nH_n\sin(2\pi ns)-\beta nH_n\cos(2\pi ns)\).  Equating the coefficients of
+each harmonic in \(G/G^0=1+\varepsilon g\) therefore produces the two real equations
+
+\[
+-\alpha nF_n-\beta nH_n=2q^n,
+\qquad
+\beta nF_n-\alpha nH_n=0 .
+\tag{19}
+\]
+
+Their solution is
+
+\[
+\boxed{
+F_n=-\frac{2\alpha q^n}{n(\alpha^2+\beta^2)},\qquad
+H_n=-\frac{2\beta q^n}{n(\alpha^2+\beta^2)},\qquad
+f(s)=\sum_{n=1}^{\infty}[F_n\cos(2\pi ns)+H_n\sin(2\pi ns)] .
+}
+\tag{20}
+\]
+
+This construction makes \(f\) periodic and of exactly zero mean.  With \(q=0.5\) and
+\(\nu=0.3\),
+
+\[
+B=\frac{398}{175},\qquad
+\alpha=8.061917630141732,\qquad
+\beta=-1.0363634056772721 .
+\]
+
+For the intensity-factor samples, define
+
+\[
+W_n(s)=F_n\cos(2\pi ns)+H_n\sin(2\pi ns),\qquad
+f'(s)=\sum_{n=1}^{\infty}2\pi n[-F_n\sin(2\pi ns)+H_n\cos(2\pi ns)] .
+\]
+
+The same front-weight solution (12), now applied to (20), gives
+
+\[
+\boxed{
+\begin{aligned}
+\kappa_1&=-\sum_{n=1}^{\infty}\pi nW_n,\\
+\kappa_2&=-\sum_{n=1}^{\infty}\pi n(2-\nu)r_2W_n-c_{23}r_3f',\\
+\kappa_3&=-\sum_{n=1}^{\infty}\frac{\pi nr_3}{1-\nu}W_n+c_{32}r_2f' .
+\end{aligned}}
+\tag{21}
+\]
+
+`solve.py` truncates at 100 modes, evaluates (20) and (21) at \(s=k/16\), and writes the
+arrays in the required order.  Because \(q^n=2^{-n}\), the discarded terms are far below
+the output precision.  The numerical sample values are reproduced here for readability:
+
+| \(k\) | \(f\) | \(\kappa_1\) | \(\kappa_2\) | \(\kappa_3\) |
+|---:|---:|---:|---:|---:|
+| 0 | -0.169160491880 | 0.766696270969 | 0.652163988030 | 0.976754669186 |
+| 1 | -0.126007011868 | 0.440435240651 | -0.227879850950 | 1.027520928146 |
+| 2 | -0.058836104660 | 0.082056776593 | -0.598978005473 | 0.622243477318 |
+| 3 | -0.001087764936 | -0.104346548376 | -0.635709695113 | 0.290463301027 |
+| 4 | 0.041774477185 | -0.192762924589 | -0.574738975990 | 0.072405521410 |
+| 5 | 0.071423582375 | -0.235136489492 | -0.490562890701 | -0.074640431633 |
+| 6 | 0.089950277845 | -0.254246763399 | -0.401782203879 | -0.180295776011 |
+| 7 | 0.098835752708 | -0.259766025383 | -0.311349931669 | -0.260965721982 |
+| 8 | 0.098952544353 | -0.255565423656 | -0.217387996010 | -0.325584889729 |
+| 9 | 0.090670008894 | -0.242415954602 | -0.115814012104 | -0.378803391687 |
+| 10 | 0.073919292118 | -0.218637126582 | -0.000460320629 | -0.422148196931 |
+| 11 | 0.048214344591 | -0.179365233637 | 0.137981161747 | -0.453425908041 |
+| 12 | 0.012683037696 | -0.113915583799 | 0.313873380778 | -0.463107389084 |
+| 13 | -0.033652628263 | 0.000640268241 | 0.547495491135 | -0.422582886293 |
+| 14 | -0.090238208056 | 0.210427990808 | 0.847770179857 | -0.249624132420 |
+| 15 | -0.147444831993 | 0.556088710818 | 1.075538903126 | 0.242029295859 |
+
+Finally, \(G^0=\Gamma_0\) and (7) give
+
+\[
+\boxed{\texttt{K10_scaled}=\frac1{\sqrt B}=\sqrt{\frac{175}{398}}
+=0.6630976492661631 .}
+\tag{22}
+\]
+
+### 4.4 Maxima, minima, and numerical checks
+
+The script scans 32,768 equally spaced points over a complete period, then uses
+`scipy.optimize.brentq` on the analytically differentiated Fourier series to locate each
+extremum.  This gives
+
+\[
+\begin{aligned}
+&f_{\min}=-0.170164935515813\quad\text{at }s=-0.010194733470791,\\
+&f_{\max}=0.099956987989094\quad\text{at }s=0.469499033010935,\\
+&\texttt{front_peak_to_peak}=0.270121923504907,\\
+&\max\kappa_3=1.114996535497047\quad\text{at }s=0.032752412209872 .
+\end{aligned}
+\]
+
+The minimum location shown above is not itself a requested output.  The requested
+\(\kappa_3\) maximum is in the specified representative interval
+\(-1/2\le s<1/2\).
+
+The checks in `checks.json` include:
+
+* evaluation of the complete residual
+  \((G-G^0)/(\varepsilon G^0)-g\) at 65,536 points;
+* direct comparison of the Fourier representation (17) with the specified rational
+  toughness function at those same points;
+* comparison of 40-mode and 100-mode evaluations at all 16 requested samples;
+* zero-mean, extremum-stationarity, and Hilbert-integral quadrature checks.
+
+At the final run the largest equilibrium and toughness-series residuals were below
+\(1.4\times10^{-15}\), and the 40-versus-100-mode sample difference was below
+\(10^{-12}\).  The computations producing the precise residuals are in `solve.py`, not
+just asserted here.

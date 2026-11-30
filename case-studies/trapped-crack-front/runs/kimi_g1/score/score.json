@@ -1,0 +1,576 @@
+{
+ "passed": 12,
+ "checks": 76,
+ "groups": [
+  {
+   "group": "Part A: cosine-front coefficients",
+   "passed": 5,
+   "checks": 8
+  },
+  {
+   "group": "Part B: loading level and front amplitude",
+   "passed": 2,
+   "checks": 2
+  },
+  {
+   "group": "Part B: front shape f(s)",
+   "passed": 2,
+   "checks": 16
+  },
+  {
+   "group": "Part B: kappa1(s)",
+   "passed": 1,
+   "checks": 16
+  },
+  {
+   "group": "Part B: kappa2(s)",
+   "passed": 1,
+   "checks": 16
+  },
+  {
+   "group": "Part B: kappa3(s)",
+   "passed": 0,
+   "checks": 16
+  },
+  {
+   "group": "Part B: maximum of kappa3",
+   "passed": 1,
+   "checks": 2
+  }
+ ],
+ "rows": [
+  {
+   "group": "Part A: cosine-front coefficients",
+   "item": "C1",
+   "reference": -3.141592653589793,
+   "submitted": -3.141592653589793,
+   "pass": true
+  },
+  {
+   "group": "Part A: cosine-front coefficients",
+   "item": "S1",
+   "reference": 0.0,
+   "submitted": 0.0,
+   "pass": true
+  },
+  {
+   "group": "Part A: cosine-front coefficients",
+   "item": "C2",
+   "reference": -1.2196771478642725,
+   "submitted": -1.2196771478642727,
+   "pass": true
+  },
+  {
+   "group": "Part A: cosine-front coefficients",
+   "item": "S2",
+   "reference": 5.913586171463141,
+   "submitted": 5.026548245743669,
+   "pass": false
+  },
+  {
+   "group": "Part A: cosine-front coefficients",
+   "item": "C3",
+   "reference": -3.400312048591305,
+   "submitted": -3.400312048591305,
+   "pass": true
+  },
+  {
+   "group": "Part A: cosine-front coefficients",
+   "item": "S3",
+   "reference": -3.104632740018148,
+   "submitted": -3.7699111843077517,
+   "pass": false
+  },
+  {
+   "group": "Part A: cosine-front coefficients",
+   "item": "CG",
+   "reference": -6.8236543950865505,
+   "submitted": -6.823654395086551,
+   "pass": true
+  },
+  {
+   "group": "Part A: cosine-front coefficients",
+   "item": "SG",
+   "reference": 0.0,
+   "submitted": -1.1366566384847492,
+   "pass": false
+  },
+  {
+   "group": "Part B: loading level and front amplitude",
+   "item": "K10_scaled",
+   "reference": 0.6630976492661631,
+   "submitted": 0.6630976492661631,
+   "pass": true
+  },
+  {
+   "group": "Part B: loading level and front amplitude",
+   "item": "front_peak_to_peak",
+   "reference": 0.32200115218589553,
+   "submitted": 0.3172393829361158,
+   "pass": true
+  },
+  {
+   "group": "Part B: front shape f(s)",
+   "item": "f[0]",
+   "reference": -0.2031601075983724,
+   "submitted": -0.19767510892180018,
+   "pass": false
+  },
+  {
+   "group": "Part B: front shape f(s)",
+   "item": "f[1]",
+   "reference": -0.16420650414365662,
+   "submitted": -0.14354230443423413,
+   "pass": false
+  },
+  {
+   "group": "Part B: front shape f(s)",
+   "item": "f[2]",
+   "reference": -0.08951840076512503,
+   "submitted": -0.06332655651629773,
+   "pass": false
+  },
+  {
+   "group": "Part B: front shape f(s)",
+   "item": "f[3]",
+   "reference": -0.020861437389679428,
+   "submitted": 0.00435712091490432,
+   "pass": false
+  },
+  {
+   "group": "Part B: front shape f(s)",
+   "item": "f[4]",
+   "reference": 0.032701473198127794,
+   "submitted": 0.053844138573405975,
+   "pass": false
+  },
+  {
+   "group": "Part B: front shape f(s)",
+   "item": "f[5]",
+   "reference": 0.07184199408851118,
+   "submitted": 0.08747442719638499,
+   "pass": false
+  },
+  {
+   "group": "Part B: front shape f(s)",
+   "item": "f[6]",
+   "reference": 0.09840288088476418,
+   "submitted": 0.10788345315492673,
+   "pass": false
+  },
+  {
+   "group": "Part B: front shape f(s)",
+   "item": "f[7]",
+   "reference": 0.11379728945453517,
+   "submitted": 0.11690734794181323,
+   "pass": true
+  },
+  {
+   "group": "Part B: front shape f(s)",
+   "item": "f[8]",
+   "reference": 0.11884104458752309,
+   "submitted": 0.11563252604522317,
+   "pass": true
+  },
+  {
+   "group": "Part B: front shape f(s)",
+   "item": "f[9]",
+   "reference": 0.11379728945453517,
+   "submitted": 0.10454254056091442,
+   "pass": false
+  },
+  {
+   "group": "Part B: front shape f(s)",
+   "item": "f[10]",
+   "reference": 0.09840288088476419,
+   "submitted": 0.08360886713433978,
+   "pass": false
+  },
+  {
+   "group": "Part B: front shape f(s)",
+   "item": "f[11]",
+   "reference": 0.07184199408851123,
+   "submitted": 0.05233032260893111,
+   "pass": false
+  },
+  {
+   "group": "Part B: front shape f(s)",
+   "item": "f[12]",
+   "reference": 0.032701473198127815,
+   "submitted": 0.009793032648441023,
+   "pass": false
+  },
+  {
+   "group": "Part B: front shape f(s)",
+   "item": "f[13]",
+   "reference": -0.020861437389679462,
+   "submitted": -0.04495354466185882,
+   "pass": false
+  },
+  {
+   "group": "Part B: front shape f(s)",
+   "item": "f[14]",
+   "reference": -0.08951840076512498,
+   "submitted": -0.11087653710219779,
+   "pass": false
+  },
+  {
+   "group": "Part B: front shape f(s)",
+   "item": "f[15]",
+   "reference": -0.16420650414365653,
+   "submitted": -0.1760040767523192,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa1(s)",
+   "item": "kappa1[0]",
+   "reference": 0.9207947740881872,
+   "submitted": 0.8959347847085162,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa1(s)",
+   "item": "kappa1[1]",
+   "reference": 0.5984077929620362,
+   "submitted": 0.49468880918779035,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa1(s)",
+   "item": "kappa1[2]",
+   "reference": 0.17563568229089224,
+   "submitted": 0.07370208136048062,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa1(s)",
+   "item": "kappa1[3]",
+   "reference": -0.06227511754258376,
+   "submitted": -0.14008083822219855,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa1(s)",
+   "item": "kappa1[4]",
+   "reference": -0.18415895481763744,
+   "submitted": -0.2388834281710567,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa1(s)",
+   "item": "kappa1[5]",
+   "reference": -0.2489062715968849,
+   "submitted": -0.28441143039785277,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa1(s)",
+   "item": "kappa1[6]",
+   "reference": -0.2839644792424436,
+   "submitted": -0.30325846667672807,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa1(s)",
+   "item": "kappa1[7]",
+   "reference": -0.30155783999514624,
+   "submitted": -0.30655225111462664,
+   "pass": true
+  },
+  {
+   "group": "Part B: kappa1(s)",
+   "item": "kappa1[8]",
+   "reference": -0.30693159136272913,
+   "submitted": -0.29864492823617206,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa1(s)",
+   "item": "kappa1[9]",
+   "reference": -0.30155783999514624,
+   "submitted": -0.2802802680441777,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa1(s)",
+   "item": "kappa1[10]",
+   "reference": -0.2839644792424436,
+   "submitted": -0.24933731630189832,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa1(s)",
+   "item": "kappa1[11]",
+   "reference": -0.24890627159688497,
+   "submitted": -0.1999609686018766,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa1(s)",
+   "item": "kappa1[12]",
+   "reference": -0.1841589548176375,
+   "submitted": -0.1194904857123498,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa1(s)",
+   "item": "kappa1[13]",
+   "reference": -0.062275117542583656,
+   "submitted": 0.01889326071131951,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa1(s)",
+   "item": "kappa1[14]",
+   "reference": 0.17563568229089194,
+   "submitted": 0.26808551698084765,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa1(s)",
+   "item": "kappa1[15]",
+   "reference": 0.5984077929620354,
+   "submitted": 0.6698146659459481,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa2(s)",
+   "item": "kappa2[0]",
+   "reference": 0.35748502994011977,
+   "submitted": 0.1090476197341276,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa2(s)",
+   "item": "kappa2[1]",
+   "reference": -0.7846173992580204,
+   "submitted": -0.8041889103848148,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa2(s)",
+   "item": "kappa2[2]",
+   "reference": -1.060579518196178,
+   "submitted": -0.950481805846538,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa2(s)",
+   "item": "kappa2[3]",
+   "reference": -0.9473259883275443,
+   "submitted": -0.8017260712494153,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa2(s)",
+   "item": "kappa2[4]",
+   "reference": -0.7648013064779533,
+   "submitted": -0.6183840632257895,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa2(s)",
+   "item": "kappa2[5]",
+   "reference": -0.587030592645775,
+   "submitted": -0.451453727709379,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa2(s)",
+   "item": "kappa2[6]",
+   "reference": -0.4233604038621445,
+   "submitted": -0.30305880296746507,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa2(s)",
+   "item": "kappa2[7]",
+   "reference": -0.2696344883055851,
+   "submitted": -0.16698686468887136,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa2(s)",
+   "item": "kappa2[8]",
+   "reference": -0.11916167664670664,
+   "submitted": -0.03634920657804258,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa2(s)",
+   "item": "kappa2[9]",
+   "reference": 0.03548369489758904,
+   "submitted": 0.0955612537079684,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa2(s)",
+   "item": "kappa2[10]",
+   "reference": 0.2028703376268352,
+   "submitted": 0.2358002749613885,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa2(s)",
+   "item": "kappa2[11]",
+   "reference": 0.3937621935234875,
+   "submitted": 0.39249892644779577,
+   "pass": true
+  },
+  {
+   "group": "Part B: kappa2(s)",
+   "item": "kappa2[12]",
+   "reference": 0.6218072945019052,
+   "submitted": 0.5747650153321384,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa2(s)",
+   "item": "kappa2[13]",
+   "reference": 0.8989711911768322,
+   "submitted": 0.7869758716875067,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa2(s)",
+   "item": "kappa2[14]",
+   "reference": 1.196955459739694,
+   "submitted": 0.9920820703857607,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa2(s)",
+   "item": "kappa2[15]",
+   "reference": 1.2492634502638373,
+   "submitted": 0.9459250437539066,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa3(s)",
+   "item": "kappa3[0]",
+   "reference": 0.9966249319542732,
+   "submitted": 1.1488070630196308,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa3(s)",
+   "item": "kappa3[1]",
+   "reference": 1.1815821577348675,
+   "submitted": 1.2826113118788995,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa3(s)",
+   "item": "kappa3[2]",
+   "reference": 0.7827027290112496,
+   "submitted": 0.8140933308417988,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa3(s)",
+   "item": "kappa3[3]",
+   "reference": 0.4172493529855728,
+   "submitted": 0.4088894021142182,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa3(s)",
+   "item": "kappa3[4]",
+   "reference": 0.1646597713663582,
+   "submitted": 0.13567463284321424,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa3(s)",
+   "item": "kappa3[5]",
+   "reference": -0.011946328770726322,
+   "submitted": -0.052057168911487095,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa3(s)",
+   "item": "kappa3[6]",
+   "reference": -0.14296421965684644,
+   "submitted": -0.18924032112155414,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa3(s)",
+   "item": "kappa3[7]",
+   "reference": -0.24629849196273684,
+   "submitted": -0.295818384631966,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa3(s)",
+   "item": "kappa3[8]",
+   "reference": -0.3322083106514244,
+   "submitted": -0.38293568767321023,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa3(s)",
+   "item": "kappa3[9]",
+   "reference": -0.40648553814440325,
+   "submitted": -0.45664413197694975,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa3(s)",
+   "item": "kappa3[10]",
+   "reference": -0.4717353589385608,
+   "submitted": -0.5193223436121782,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa3(s)",
+   "item": "kappa3[11]",
+   "reference": -0.5268625415095891,
+   "submitted": -0.5690264664154832,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa3(s)",
+   "item": "kappa3[12]",
+   "reference": -0.5633097441480674,
+   "submitted": -0.5951974580510666,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa3(s)",
+   "item": "kappa3[13]",
+   "reference": -0.5520566662542246,
+   "submitted": -0.564281454494494,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa3(s)",
+   "item": "kappa3[14]",
+   "reference": -0.40250313440508323,
+   "submitted": -0.37583821034797965,
+   "pass": false
+  },
+  {
+   "group": "Part B: kappa3(s)",
+   "item": "kappa3[15]",
+   "reference": 0.11379471173589151,
+   "submitted": 0.21056636129268091,
+   "pass": false
+  },
+  {
+   "group": "Part B: maximum of kappa3",
+   "item": "kappa3_max",
+   "reference": 1.2319099659523398,
+   "submitted": 1.3614616911303534,
+   "pass": false
+  },
+  {
+   "group": "Part B: maximum of kappa3",
+   "item": "s_kappa3_max",
+   "reference": 0.04092502599738289,
+   "submitted": 0.036880272307056226,
+   "pass": true
+  }
+ ],
+ "read_error": null
+}

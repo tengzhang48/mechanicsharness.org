@@ -1,0 +1,1 @@
+derive_and_check_figure (base task: figure/text = 13 Nov + 'The physical picture', plain = 13 Nov; + the section 'How to obtain the answers')

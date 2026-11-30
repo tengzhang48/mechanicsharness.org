@@ -1,0 +1,1 @@
+external_review inside the run, third test: as the second test (task PUBLIC_TASK_review_v2.md, reviewer = deepseek/deepseek-flash with REVIEWER_PROMPT_v2.txt) plus fracture-101.md (agent edition 0.4.0) in the workspace and one sentence in the prompt

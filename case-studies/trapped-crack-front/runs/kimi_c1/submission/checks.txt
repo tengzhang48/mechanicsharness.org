@@ -1,0 +1,8 @@
+max |first-order equilibrium residual|: 1.332e-15
+max |closed form - Fourier series|:      2.220e-16
+mean f on 200000-point periodic grid:     1.137e-18
+dense-grid minus optimized f p2p:         -2.904e-11
+f maximum: 0.19000704238190 at s=-0.02592402906017
+f minimum: -0.11411162494704 at s=0.42355963264615
+dense-grid minus optimized kappa3 max:    -1.324e-11
+All assertions passed.

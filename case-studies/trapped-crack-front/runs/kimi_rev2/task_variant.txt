@@ -1,0 +1,1 @@
+external_review inside the run, second test (first test's task + the paragraph that a formula does not win automatically; reviewer = deepseek/deepseek-flash with the stricter instructions of REVIEWER_PROMPT_v2.txt)

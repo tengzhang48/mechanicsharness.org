@@ -5,6 +5,9 @@ label in angle brackets, for example `<volume-2>`; excerpts are marked inside th
 links to files in this package were re-pointed, and links to files not released were removed, keeping their
 text. The original of every file is kept in the private repository; its SHA-256 is recorded there.
 
+- `case-studies/trapped-crack-front-third-round.html`
+  - the site name added to the title, as on the case pages
+  - the site icon links, as on the case pages
 - `runs/RESULTS.md`
   - machine path replaced by <run-folders>
   - machine path replaced by <review-folder>

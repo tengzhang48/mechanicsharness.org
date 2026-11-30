@@ -1,0 +1,13 @@
+half-space Navier residual (normalized ODE): 7.105427357601002e-15
+half-space DtN matrix absolute error: 2.886579864025407e-15
+full crack traction/jump operator absolute error: 1.7763568394002505e-15
+dimensional Wiener--Hopf basis-change absolute error: 2.531698018113677e-15
+scaled Wiener--Hopf equation absolute residual: 1.1801832636420706e-15
+dimensional Wiener--Hopf equation absolute residual: 2.025966904339278e-15
+physical source/jump normalization absolute error: 5.551115123125783e-17
+physical near-tip response absolute error: 1.1775693440128312e-16
+real +/-k assembly and local-frame error: 5.421010862427522e-20
+bounded finite-part integral max error: 5.435651928564766e-13
+independent kappa3 maximum location difference: 0.0
+independent kappa3 maximum value difference: 0.0
+All elastic, Wiener--Hopf, integral and Part-B checks passed.

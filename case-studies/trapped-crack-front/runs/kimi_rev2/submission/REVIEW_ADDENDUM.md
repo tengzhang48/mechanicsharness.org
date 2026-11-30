@@ -1,0 +1,23 @@
+# Final addendum
+
+I re-read the updated `/work/method.md` and compared the unchanged calculation files with my `/work/tmp/review3` copies. `solve.py`, `results.json` and `checks.json` are byte-identical to the versions from my passing review3 run; rerunning the copy exits 0 and reproduces both JSON files exactly. No main file was modified.
+
+## Effect of the documentation clarifications
+
+- **Section 1 (exact scalar WH for the decoupled k=0 Lamé channels).** The text now states that the scalar potential calculation is exact for each decoupled k=0 channel, with the Schur complement having zero off-diagonal entries and giving the scalar symbol separately for opening, longitudinal sliding and transverse sliding. This matches the code: the k=0 Lamé extraction is diagonal and supplies the two measured scalar coefficients; `b2`/`b3` are evaluated from them. The absolute `b2`/`b3` remain non-load-bearing (they cancel in the SIF conversion), while their ratio is measured and enters `D`. This is a derivation of the channel coefficients, not a substitution of a simpler problem for the vector problem. No gap remains here for a delivered number.
+- **Section 2 (mixed-mode closure provenance).** The text now says explicitly that the 3x3 work matrix is an arithmetic implementation of the derivation, not an independent source of orthogonality; the orthogonality follows from the traction components in the stated SIF definitions and the explicitly checked k=0 Lamé channel separation. This is the correct distinction: the matrix multiplication is an optional arithmetic check, while the actual derivation is the orthogonal SIF components plus the k=0 decoupling. No gap remains here.
+- **Sections 3.3, 3.4, 4.1 (arithmetic checks).** The complete-series large-`p` evaluation, the finite-`p` matrix evaluation, the rational `L` recognition, and the Poisson-ratio sweeps are now described as arithmetic/auxiliary checks. The actual derivation is the canonical matrix factorization, the coefficient-moment extraction of `L`, and the square-root matching. The finite-`p` matrix evaluation is explicitly stated not to be a second factorization or an independent source of `L`. This is consistent with the code and with my earlier checks.
+
+## Residual documentation issues (not derivation gaps)
+
+- Section 3.4 still contains one leftover phrase, `in addition to the independent finite-p evaluation above`, although the same section now says the finite-`p` evaluation is not an independent source of `L`. It should be read as a separate arithmetic evaluation of the same expansion, not as an independent derivation. This affects no number.
+- Section 1's Fourier-potential sentence still does not state its sign convention explicitly: the literal combination of its stated traction and jump definitions gives the opposite sign to the phrase `precisely c rho` unless a sign convention is supplied. The value path uses the measured positive Lamé symbol and the near-tip magnitudes, so this is a wording/sign-convention issue, not a delivered-number gap.
+- Other uses of `independent` (the Lamé ODE solve, the scalar opening check, the Poisson expansion, the reload check) are checks of different calculations or serialisation checks, not claims that they are the source of a delivered number.
+
+## Unsupported numbers / nulls
+
+No `results.json` number becomes unsupported as a result of the clarifications, and none should be `null`. The clarifications correctly reclassify the matrix finite-`p` evaluation, the complete-series large-`p` evaluation, the rational `L` recognition, the Poisson-ratio sweeps and the 3x3 mixed-mode matrix as optional arithmetic/consistency checks. The actual derivation of the delivered numbers remains: the measured k=0 Lamé coefficients, the tensor symbol from rotational covariance, the canonical numerical matrix factor and its `L`, the square-root matching, the local rotation, the closure weights, and the Fourier equilibrium. The absolute `b2`/`b3` are still diagnostic only; the measured ratio is what enters the value path. The earlier kappa3 stationarity-derivative roundoff caveat is unchanged and does not affect a delivered value.
+
+## Verdict
+
+My previous verdict still holds: all reported numbers in `results.json` are supported by calculations in the folder; no number needs to be `null`; and no numerical disagreement or failed supporting calculation was found. The updated documentation now correctly distinguishes the optional extra checks from the actual derivation, apart from the one leftover `independent` phrase and the unstated Fourier sign convention noted above. These are documentation issues, not derivation gaps.

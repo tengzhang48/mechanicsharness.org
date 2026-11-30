@@ -5,7 +5,7 @@
 1. Copies this folder to a new temporary directory and works only there.
 2. Checks every file listed in SHA256SUMS: present and unchanged, and no file that is not listed.
 3. Recomputes the reference, key/reference.py, and compares it with key/reference.json.
-4. Scores each of the seven saved answers again with scorer/score.py and scorer/rubric.py (runs/<run>/submission) and
+4. Scores each of the fifteen saved answers again with scorer/score.py and scorer/rubric.py (runs/<run>/submission) and
    compares the checks that pass and the points with the saved ones (runs/<run>/score). The run glm_r1 saved no
    results.json: there the check is that it scores 0 of 76 and 0 points, as saved.
 5. Runs the scorer's controls, scorer/check_controls.py: the key earns 76 of 76 and 100 points, seven wrong first-order
@@ -15,7 +15,8 @@ Prints one line per check and exits with status 0 only if all pass.
 """
 import hashlib, json, os, shutil, subprocess, sys, tempfile
 
-RUNS = ['codex_1', 'kimi_1', 'deepseek_1', 'glm_1', 'kimi_r1', 'deepseek_r1', 'glm_r1']
+RUNS = ['codex_1', 'kimi_1', 'deepseek_1', 'glm_1', 'kimi_r1', 'deepseek_r1', 'glm_r1',
+        'kimi_c1', 'kimi_d1', 'kimi_g1', 'kimi_s1', 'kimi_n1', 'kimi_rev1', 'kimi_rev2', 'kimi_101a']
 
 
 def main():

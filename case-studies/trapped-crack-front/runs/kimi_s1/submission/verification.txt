@@ -1,0 +1,11 @@
+All analytical and numerical checks passed.
+D = 398/175 = 2.274285714285714; eta = 6/17 = 0.352941176470588
+Equilibrium max residual (shape kernel): 1.776e-15
+Equilibrium max residual (Irwin):        1.998e-15
+Fourier tail 2*q^NMAX:                   1.368e-48
+front minimum -0.205703205422411 at s=-0.045191841303926
+front maximum 0.129749491796800 at s=0.371055310125981
+kappa3 minimum -0.810361438720758 at s=-0.226458126362167
+kappa3 maximum 1.761912092371951 at s=0.040803289888627
+Dense-grid max kappa3: 1.761912092075519
+0.3354526972192114

@@ -1,0 +1,1 @@
+external_review inside the run (no_remembered_formula version + one paragraph asking for a review by the agent reviewer; reviewer = deepseek/deepseek-flash with the fixed instructions of REVIEWER_PROMPT.txt)

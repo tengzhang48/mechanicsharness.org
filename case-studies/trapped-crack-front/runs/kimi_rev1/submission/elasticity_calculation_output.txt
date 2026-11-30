@@ -1,0 +1,13 @@
+Half-space sagittal traction/displacement matrix H=
+[[-9.33333333+0.j          0.        +2.66666667j]
+ [ 0.        -2.66666667j -9.33333333+0.j        ]]
+Crack discontinuity matrix after eliminating the common field:
+[[4.28571429-0.j 0.        +0.j]
+ [0.        +0.j 4.28571429-0.j]]
+real expected diagonal (in-plane sliding/opening): [4.28571429 4.28571429]
+Rotated sliding operator, transverse impedance, and determinant checks passed.
+Wiener-Hopf expansion: {'c1_p^-1': -0.5, 'c2_p^-2': 0.375, 'beta/kappa': 0.5}
+Direct trace transforms (numeric, Gamma): [(0.4319188001695329, 0.4319188001695327), (-0.9934132403905003, -0.9934132403899251)]
+Angular-field Navier and traction derivative checks: True
+Closure integral: pi/2; Irwin factors per K^2: (0.049999999999999996, 0.07142857142857142)
+All algebraic elasticity checks passed.

@@ -1,0 +1,15 @@
+{
+  "max_abs_equilibrium_residual_on_65536_points": 1.3322676295501878e-15,
+  "max_abs_toughness_fourier_residual": 1.1102230246251565e-15,
+  "max_abs_40_vs_100_mode_sample_difference": 9.78328529299688e-13,
+  "hilbert_dirichlet_finite_interval_quadrature_error": 7.993605777301127e-15,
+  "f_mean_on_65536_points": -1.0408340855860843e-17,
+  "abs_fprime_at_f_min": 5.134781488891321e-16,
+  "abs_fprime_at_f_max": 3.4694469519506363e-18,
+  "abs_k3prime_at_k3_max": 5.6465943032435455e-08,
+  "partB_f_min_location": -0.010194733470791473,
+  "partB_f_max_location": 0.4694990330109352,
+  "partB_f_min": -0.17016493551581305,
+  "partB_f_max": 0.09995698798909412,
+  "n_modes_delivered": 100
+}
